@@ -1,0 +1,20 @@
+# Python & PyTorch temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pt
+*.pth
+*.npy
+*.npz
+
+# Runtime generated directories
+Analytical_Validation_Results/
+images/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.vscode/
+.idea/
