@@ -3,11 +3,10 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-Academic%20Open%20Source-green.svg)](LICENSE)
-[![Journal](https://img.shields.io/badge/Journal-CMAME%20(Elsevier)-orange.svg)](https://www.sciencedirect.com/journal/computer-methods-in-applied-mechanics-and-engineering)
+[![Status](https://img.shields.io/badge/Status-Research%20Manuscript-blue.svg)]()
 
 Official computational repository for the research treatise:  
-**"A Unified Hybrid Chebyshev–Fourier Variational PINN Framework for Static Bending, Free Vibration, Modal Damping, and Buckling Instability Analysis of Homogeneous Isotropic Cylindrical Shells"**  
-Submitted to *Computer Methods in Applied Mechanics and Engineering* (CMAME), Elsevier.
+**"A Unified Hybrid Chebyshev–Fourier Variational PINN Framework for Static Bending, Free Vibration, Modal Damping, and Buckling Instability Analysis of Homogeneous Isotropic Cylindrical Shells"**
 
 ### Authors
 - **Vivek Kumar Yadav**  
