@@ -122,22 +122,6 @@ python pinn_parametric_studies.py
 
 ---
 
-## Citation
-
-If you use this code or benchmark data in your research, please cite our paper:
-
-```bibtex
-@article{Yadav2026_CMAME_Shells,
-  title   = {A Unified Variational Physics-Informed Neural Network Framework for Static Bending, Free Vibration, Modal Damping, and Buckling Instability Analysis of Homogeneous Isotropic Cylindrical Shells},
-  author  = {Yadav, Vivek and Co-Authors},
-  journal = {Computer Methods in Applied Mechanics and Engineering},
-  year    = {2026},
-  note    = {Under Review}
-}
-```
-
----
-
 ## License
 
 This project is licensed under the Academic Open-Source License. See the [LICENSE](LICENSE) file for details.

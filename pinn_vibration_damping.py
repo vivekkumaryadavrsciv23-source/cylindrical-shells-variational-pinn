@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 PINN_VIBRATION_DAMPING.PY - Variational Multi-Modal Vibration and Damping Solver
-Target Journal: Computer Methods in Applied Mechanics and Engineering (CMAME)
+Research Area: Computational Mechanics & Scientific Machine Learning
 
 Implements the Energy-Consistent Multi-Head PINN Eigensolver (Section 3.5 of Manuscript):
 1. Multi-head neural displacement field outputting the first 12 resonant modes (6 doublet pairs).
