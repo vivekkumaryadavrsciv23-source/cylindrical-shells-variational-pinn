@@ -9,6 +9,15 @@ Official computational repository for the research treatise:
 **"A Unified Variational Physics-Informed Neural Network Framework for Static Bending, Free Vibration, Modal Damping, and Buckling Instability Analysis of Homogeneous Isotropic Cylindrical Shells"**  
 Submitted to *Computer Methods in Applied Mechanics and Engineering* (CMAME), Elsevier.
 
+### Authors
+- **Vivek Kumar Yadav**  
+  *Department of Civil Engineering, Indian Institute of Technology (BHU), Varanasi 221005, India*
+- **Kshitij Kumar Yadav**  
+  *Department of Civil Engineering, Indian Institute of Technology (BHU), Varanasi 221005, India*
+- **Rajesh Kumar*** (*Corresponding Author*)  
+  *Department of Civil Engineering, Indian Institute of Technology (BHU), Varanasi 221005, India*  
+  *E-mail:* `rkumar.civ@iitbhu.ac.in`
+
 ---
 
 ## Overview
