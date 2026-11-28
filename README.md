@@ -3,7 +3,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-Academic%20Open%20Source-green.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Submitted%20to%20CMAME-blue.svg)]()
+[![Status](https://img.shields.io/badge/Status-Submitted%20to%20Thin--Walled%20Structures-blue.svg)]()
 
 Official computational repository for the research treatise:  
 **"A Unified Hybrid Chebyshev–Fourier Variational PINN Framework for Static Bending, Free Vibration, Modal Damping, and Buckling Instability Analysis of Homogeneous Isotropic Cylindrical Shells"**
